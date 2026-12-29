@@ -6,6 +6,16 @@ All notable changes to `phil/reputation` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-29
+
+### Added
+
+- `Reputation::correct()` takes a key, `once`: the same correction sent twice under it is recorded once.
+
+### Changed
+
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
 ## 0.1.0-alpha - 2026-12-02
 
 ### Added

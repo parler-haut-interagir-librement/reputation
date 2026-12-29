@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9d45153c6ffb7ecf7617e39e337f24c2db064dc387bd36da515beff5a04ac0b0 -->
+<!-- phil-dev source-sha256=6dc011c33fd574c7fc0e450bcc768cd7b90f80c81fd699e15d543a6cc5ab3cf1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/reputation` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-29
+
+### Ajouté
+
+- `Reputation::correct()` prend une clé, `once` : la même correction envoyée deux fois sous cette clé n'est enregistrée
+  qu'une fois.
+
+### Modifié
+
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
 
 ## 0.1.0-alpha - 2026-12-02
 
